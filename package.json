@@ -1,0 +1,21 @@
+{
+  "name": "logic-step-tutor",
+  "version": "0.1.0",
+  "description": "CLI-first solo project that helps me trace reasoning chains with narrative steps.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/index.ts",
+    "lint": "eslint src --ext .ts",
+    "test": "node --loader ts-node/esm tests/generator.test.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.0.0",
+    "inquirer": "^9.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0"
+  }
+}
